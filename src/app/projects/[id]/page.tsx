@@ -4,6 +4,33 @@ import { projects } from "@/data/projects";
 
 import styles from "./page.module.css";
 
+export async function generateMetadata({
+    params,
+}: {
+    params: Promise<{ id: string }>;
+}) {
+    const { id } = await params;
+    const pid = Number(id);
+    const project = projects[pid];
+
+    return {
+        title: project.title,
+        description: project.summary,
+        openGraph: {
+            title: project.title,
+            description: project.summary,
+            url: `https://kianpisheh.com/projects/${pid}`,
+            images: [
+                {
+                    url: `https://kianpisheh.com${project.image_src}`,
+                    width: 1200,
+                    height: 630,
+                },
+            ],
+        },
+    };
+}
+
 export default async function ProjectPage({
     params,
 }: {
