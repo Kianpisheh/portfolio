@@ -1,0 +1,87 @@
+.projDetailContainer {
+    background-color: #fffafa;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    overflow-y: auto; /* enables vertical scrolling */
+    padding: 20px;
+    padding-bottom: 60px; /* 👈 add this */
+}
+
+.projDetailInner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    max-width: 900px;
+    margin-bottom: 80px; /* 👈 consistent bottom spacing */
+}
+
+.projDetailPreview {
+    width: 790px;
+}
+
+.projDetailTitleContainer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 7px;
+    width: 790px;
+}
+
+.projDetailTitleContainer svg {
+    padding-left: 10px;
+}
+
+.projDetailTitle {
+    font-size: 32px;
+    font-weight: light;
+    margin-bottom: 5px;
+}
+
+.projSectionContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.projDetailSummary {
+    font-size: 18px;
+    font-weight: light;
+    width: 790px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.projDetailImage {
+    width: 100%;
+    height: auto;
+}
+
+.projSectionTitle {
+    font-size: 28px;
+    font-weight: light;
+    margin-bottom: 5px;
+}
+
+.paperLinkContainer {
+    padding-top: 3px;
+    justify-content: center;
+    display: flex;
+    gap: 5px;
+    cursor: pointer;
+    display: flex;
+}
+
+.pdfBtn {
+    margin-top: 10px;
+    width: 120px;
+}

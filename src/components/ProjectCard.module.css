@@ -1,0 +1,64 @@
+.projectContainer {
+    width: 790px;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.projTitle {
+    font-weight: 300;
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+.projHeaderDescription {
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.projects {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.projHeader {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    background-color: #1f1e1e;
+    height: 170px;
+    color: rgb(255, 255, 255);
+    padding-left: 20px;
+    padding-top: 15px;
+    text-decoration: none;
+}
+
+.projTitleContainer {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.projTitleContainer p {
+    margin-bottom: 0px;
+    margin-top: 0px;
+    cursor: pointer;
+}
+
+.projHeaderDescription {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.projImage {
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+}
+
+.paperLinkContainer a {
+    display: flex;
+    flex-direction: row;
+}

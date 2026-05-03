@@ -1,0 +1,85 @@
+.aboutSection {
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 790px;
+    align-self: center;
+    justify-self: center;
+    padding-bottom: 50px;
+    padding-top: 80px;
+}
+
+.aboutContent {
+    display: flex;
+    width: 100%;
+    gap: 30px;
+}
+
+.aboutDescription {
+    width: 520px;
+    justify-self: flex-start;
+    margin: 0px;
+    text-align: justify;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.sectionTitle {
+    font-size: 30px;
+    font-weight: 300;
+    align-self: flex-start;
+    margin: 0px;
+}
+
+.aboutProfileImage {
+    display: flex;
+    flex-direction: column;
+    width: 230px;
+    justify-self: flex-start;
+    align-self: flex-start;
+    gap: 20px;
+    padding-bottom: 80px;
+    padding-left: 50px;
+    padding-right: 30px;
+}
+
+#profile-pic {
+    width: 230px;
+    height: auto;
+}
+
+.aboutEmph {
+    /* color: #ff3e3e; */
+    text-decoration: underline solid 1px black;
+    text-underline-offset: 5px;
+    cursor: pointer;
+}
+
+.aboutTextLink {
+    text-decoration: none;
+    color: inherit;
+}
+
+.aboutEmph:hover {
+    color: #ff3e3e;
+    text-decoration: underline solid 1px #ff3e3e;
+}
+
+.contactIconsContainer {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    justify-content: center;
+}
+
+.contactIcon {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.contact-icon:hover {
+    filter: invert(42%) sepia(53%) saturate(3713%) hue-rotate(337deg)
+        brightness(103%) contrast(102%);
+}
